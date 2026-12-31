@@ -363,8 +363,8 @@ function spin(){
   const A=active(),n=A.length,seg=360/n,k=Math.floor(Math.random()*n);
   const land=(k+.15+Math.random()*.7)*seg;           // góc trên vòng quay sẽ nằm dưới kim
   const want=((-90-land)%360+360)%360,cur=((rot%360)+360)%360;
-  const from=rot,to=rot+360*(5+Math.floor(Math.random()*3))+((want-cur+360)%360);
-  const dur=reduce?700:4600+Math.random()*900,t0=performance.now();
+  const from=rot,to=rot+360*(9+Math.floor(Math.random()*3))+((want-cur+360)%360);
+  const dur=reduce?700:9500+Math.random()*1000,t0=performance.now();
   let last=-1,flap=0;
   spinning=true;$('spin').disabled=true;hub.className='dizzy';audio();
   (function frame(now){
